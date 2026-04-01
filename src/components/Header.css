@@ -1,0 +1,177 @@
+/* HEADER */
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 40px;
+  background: linear-gradient(90deg, #0f0e47, #0f0e47);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 100px; /* ✅ fixed */
+}
+
+/* LEFT */
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* LOGO */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f9a826;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+}
+
+.logo:hover {
+  transform: scale(1.1);
+}
+
+
+
+.logo:hover::after {
+  width: 100%;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links span {
+  font-size: 14px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* 🔥 underline animation */
+.nav-links span::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background: #f9a826;
+  transition: 0.3s;
+}
+
+.nav-links span:hover::after {
+  width: 100%;
+}
+
+.nav-links span:hover {
+  color: #f9a826;
+}
+
+/* 🔥 LEFT + RIGHT UNDERLINE */
+.left-section span,
+.right-section span {
+  position: relative;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.left-section span::after,
+.right-section span::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background: #f9a826;
+  transition: 0.3s;
+}
+
+.left-section span:hover::after,
+.right-section span:hover::after {
+  width: 100%;
+}
+
+.left-section span:hover,
+.right-section span:hover {
+  color: #f9a826;
+}
+
+/* SEARCH */
+.search-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.search-box input {
+  width: 60%;
+  max-width: 400px;
+  padding: 8px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  transition: 0.3s;
+  background: white;
+  color: #0f0e47;
+}
+
+/* PLACEHOLDER */
+.search-box input::placeholder {
+  color: gray;
+}
+
+/* 🔥 search focus animation */
+.search-box input:focus {
+  width: 65%;
+  box-shadow: 0 0 10px #f9a826;
+}
+
+/* RIGHT */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.right-section span {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* BUTTONS */
+.login {
+  padding: 6px 12px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login:hover {
+  background: white;
+  color: #0f4c5c;
+}
+
+.signup {
+  padding: 6px 12px;
+  background: #f9a826;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup:hover {
+  background: #ffb84d;
+  transform: scale(1.05);
+}

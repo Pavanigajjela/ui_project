@@ -1,0 +1,26 @@
+.footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer h3 {
+  color: #ffb347;
+  margin-bottom: 10px;
+}
+
+.footer-links span {
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-links span:hover {
+  color: #ff7a18;
+}
+
+.footer p {
+  margin-top: 10px;
+  font-size: 14px;
+}

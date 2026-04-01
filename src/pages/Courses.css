@@ -1,0 +1,113 @@
+/* PAGE */
+.courses-page {
+  padding: 40px 8%;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  font-size: 32px;
+  color: #0f4c5c;
+  margin-bottom: 40px;
+}
+
+/* GRID */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.course-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+/* IMAGE */
+.course-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/* CONTENT */
+.course-card h3 {
+  font-size: 18px;
+  margin: 12px;
+  color: #222;
+}
+
+.instructor {
+  font-size: 14px;
+  color: #777;
+  margin: 0 12px;
+}
+
+/* INFO ROW */
+.course-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* PRICE */
+.price {
+  font-weight: bold;
+  color: #0f4c5c;
+}
+
+/* 🔥 HOVER EFFECT */
+.course-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* IMAGE ZOOM */
+.course-card:hover img {
+  transform: scale(1.1);
+}
+
+/* 🔥 GLOW EFFECT */
+.course-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+  background: linear-gradient(45deg, #0f4c5c, #00b4d8);
+  opacity: 0;
+  z-index: -1;
+  transition: 0.4s;
+  filter: blur(20px);
+}
+
+.course-card:hover::after {
+  opacity: 0.4;
+}
+
+/* ⭐ RATING STYLE */
+.course-info span:first-child {
+  color: #f9a826;
+  font-weight: bold;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .courses-page {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+}
